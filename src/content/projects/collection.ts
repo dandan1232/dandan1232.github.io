@@ -38,6 +38,15 @@ export const projectCollection = [
     thumbnail: "narratorai",
   },
   {
+    title: { zh: "赛博小镇 · Cyber Town", en: "Cyber Town" },
+    description: {
+      zh: "在像素办公室里和三位居民交谈，他们会记住你说过的话，好感度也会随交流变化。",
+      en: "Meet three residents in a pixel-art office. They remember your conversations, and your relationship changes as you talk.",
+    },
+    source: "https://github.com/dandan1232/cyber-town",
+    thumbnail: "cyber-town",
+  },
+  {
     title: { zh: "小鲜知 · 智能到期提醒", en: "Fresh Reminder" },
     description: {
       zh: "集中管理食品保质期、证件、账单与纪念日的微信小程序。",

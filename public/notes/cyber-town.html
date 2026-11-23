@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>赛博小镇 · Cyber Town：像素办公室里的角色记忆 | Echo Notes</title>
+  <meta name="description" content="走进赛博小镇的像素办公室，看看 Canvas 场景、角色记忆、好感度和浏览器存档怎样连成一次对话。">
+  <!-- seo-enhanced -->
+  <link rel="canonical" href="https://dandan1232.github.io/notes/cyber-town.html">
+  <meta property="og:title" content="赛博小镇 · Cyber Town：像素办公室里的角色记忆 | Echo Notes">
+  <meta property="og:description" content="在像素办公室里和三位居民交谈，看看角色记忆、好感度和浏览器存档怎样一起工作。">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://dandan1232.github.io/notes/cyber-town.html">
+  <meta property="og:image" content="https://dandan1232.github.io/notes/images/cyber-town/office.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://dandan1232.github.io/notes/images/cyber-town/office.webp">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./theme.css">
+</head>
+<body>
+  <div id="particles-js"></div>
+  <main class="wrap">
+    <div class="topbar">
+      <div class="topbar-actions">
+        <a class="btn" href="./index.html">返回笔记专栏</a>
+        <a class="btn" href="../index.html">返回首页</a>
+      </div>
+      <div class="theme-switcher">
+        <button id="theme-toggle-btn" type="button" title="切换主题">🎨</button>
+      </div>
+    </div>
+    <article class="article long-form">
+      <p class="meta">2026-11-23 · 游戏 / AI 应用</p>
+      <h1>赛博小镇 · Cyber Town：像素办公室里的角色记忆</h1>
+      <p>赛博小镇是一款浏览器里的像素办公室游戏。玩家可以在办公室里走动，找 Python 工程师张三、产品经理李四或 UI 设计师王五聊天。三位居民各自保留和玩家的对话与记忆，聊天也会改变彼此的好感度。</p>
+      <p><a href="https://cyber-town.vercel.app/" target="_blank" rel="noreferrer">在线试玩 ↗</a> · <a href="https://github.com/dandan1232/cyber-town" target="_blank" rel="noreferrer">查看 GitHub 源码 ↗</a></p>
+      <figure class="article-media">
+        <a href="./images/cyber-town/office.webp">
+          <img src="./images/cyber-town/office.webp" alt="赛博小镇的像素办公室，右侧列出三位居民和各自的好感度" width="2190" height="1545">
+        </a>
+        <figcaption>办公室主界面。电脑按方向键移动，走到居民身边按 E 交谈。手机可以用触控按钮。</figcaption>
+      </figure>
+      <h2>居民怎么记起上一次聊天</h2>
+      <p>可以对张三说「我叫小雨，我喜欢写 Python」，刷新页面后问他「你还记得我叫什么、喜欢什么吗？」。回复成功后，游戏会把玩家发的消息记到当前居民名下，并更新对话、好感度和互动日志。截图里两次友善交流各增加 3 分。</p>
+      <figure class="article-media">
+        <a href="./images/cyber-town/dialogue.webp">
+          <img src="./images/cyber-town/dialogue.webp" alt="张三说记得玩家叫小雨、喜欢写 Python，好感度为 6 分" width="2190" height="1545" loading="lazy">
+        </a>
+        <figcaption>本地演示模式中，张三在刷新后仍能回忆起玩家的名字和兴趣。</figcaption>
+      </figure>
+      <p>每轮对话最多使用最近两小时内的 10 条消息，以及 5 条长期记忆。查找长期记忆时，程序把新消息和旧记忆切成相邻的两个字符，优先选重合片段多的记录，分数相同就取较新的。进度存在浏览器里，换设备时可通过「设置与存档」手动导出和导入 JSON。</p>
+      <h2>办公室和对话各自怎么实现</h2>
+      <p>Vite 构建网页，Canvas 2D 绘制办公室、人物和背景气泡，JavaScript 处理移动、碰撞和交谈距离。网页通过同一域名调用 Vercel 上的对话接口。演示模式按规则回应，配置模型后，接口会把角色设定、当前关系和选出的记忆交给 OpenAI 兼容的模型。无论哪种模式，好感度都限制在 0 到 100 分。</p>
+      <p>更详细的接口和数据流见项目的 <a href="https://github.com/dandan1232/cyber-town/blob/main/docs/architecture.md" target="_blank" rel="noreferrer">架构文档</a>。</p>
+    </article>
+  </main>
+  <script src="./theme.js"></script>
+</body>
+</html>
