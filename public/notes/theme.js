@@ -13,6 +13,7 @@ const NOTES_GROUPS = [
     label: "AI 应用",
     items: [
       { title: "Clawith 工作台与用户环境隔离", href: "./clawith-user-environment-isolation.html" },
+      { title: "JobTailor：AI 简历诊断与岗位定制", href: "./jobtailor-evidence-based-resume.html" },
       { title: "LearnSphere AI 主动回忆学习平台", href: "./learnsphere-ai-active-recall.html" },
       { title: "大模型应用开发基础", href: "./llm-app-dev-fundamentals.html" },
       { title: "RAG 从 0 到 1 落地笔记", href: "./rag-from-0-to-1-practice.html" },
@@ -30,11 +31,18 @@ const NOTES_GROUPS = [
       { title: "new-api MiniMax 视频 V2 适配器", href: "./new-api-minimax-video-v2.html" },
       { title: "new-api 视频小数秒差额结算", href: "./new-api-video-duration-reconciliation.html" },
       { title: "Anthropic 渠道 Responses 与 Codex 兼容", href: "./new-api-anthropic-responses-codex.html" },
+      { title: "Step1X-3D 的 ARM64 部署", href: "./step1x-3d-arm64-deployment.html" },
+      { title: "异步计费预扣款与退款记录", href: "./token-router-precharge-refund-ledger.html" },
       { title: "new-api 管理员菜单子角色", href: "./new-api-admin-menu-roles.html" },
       { title: "视频模型异步计费链路治理", href: "./video-model-async-billing-fixes.html" },
       { title: "new-api 峰谷定价", href: "./new-api-peak-offpeak-pricing.html" },
       { title: "三服务对象存储架构实践", href: "./object-storage-digital-asset-governance.html" }
     ]
+  },
+  {
+    id: "full-stack",
+    label: "全栈工程",
+    items: [{ title: "邀请二维码海报的跨端设计", href: "./new-api-invite-qr-poster.html" }]
   },
   {
     id: "rec",
@@ -69,6 +77,7 @@ const NOTES_GROUPS = [
     id: "games",
     label: "游戏 / 交互",
     items: [
+      { title: "赛博小镇 · Cyber Town", href: "./cyber-town.html" },
       { title: "洞庭山泉 · 山泉弹珠台", href: "./waytoagi-mountain-spring-pinball.html" },
       { title: "清洁小世界 · Clean a Little", href: "./waytoagi-clean-a-little.html" },
       { title: "我靠洗地飞起来了", href: "./waytoagi-pressure-washer-flight.html" }
@@ -83,7 +92,7 @@ const NOTES_GROUPS = [
     id: "agent",
     label: "Agent",
     items: [
-      { title: "Easy-Lagent LangChain & LangGraph", href: "./easy-lagent-langchain-langgraph.html" },
+      { title: "Easy-Langent：LangChain 与 LangGraph", href: "./easy-lagent-langchain-langgraph.html" },
       { title: "agent-skills-with-anthropic", href: "./agent-skills-with-anthropic.html" }
     ]
   }
