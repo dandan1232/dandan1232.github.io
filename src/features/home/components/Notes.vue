@@ -6,24 +6,29 @@ import { locale } from "../../../i18n/store";
 
 const notes = [
   {
-    title: "Clawith 改造：从智能体工作台到用户环境强制分离",
-    href: "/notes/clawith-user-environment-isolation.html",
-    meta: "Clawith / 用户隔离",
+    href: "/notes/model-eval-lab.html",
+    zh: { meta: "模型评测", title: "同一道题，三份模型作品怎么比？" },
+    en: { meta: "Model evaluation", title: "How do you compare three answers to the same visual prompt?" },
   },
   {
-    title: "MiniMax 视频 V2 适配：协议转换与异步结算",
-    href: "/notes/new-api-minimax-video-v2.html",
-    meta: "new-api / 视频模型接入",
+    href: "/notes/fastgpt-qwenpaw-file-delivery.html",
+    zh: { meta: "智能体工作流", title: "FastGPT 与 QwenPaw 如何把文件交给下一步" },
+    en: { meta: "Agent workflows", title: "Matching tool results and delivering files in FastGPT and QwenPaw" },
   },
   {
-    title: "视频异步计费：小数秒用量与扣费核对",
-    href: "/notes/new-api-video-duration-reconciliation.html",
-    meta: "new-api / 异步计费",
+    href: "/notes/flowguard-video-evidence.html",
+    zh: { meta: "视频证据复核", title: "FlowGuard AI 如何区分漏装和遮挡" },
+    en: { meta: "Video review", title: "FlowGuard AI and the difference between a missed step and a blocked view" },
   },
   {
-    title: "Anthropic 接入 Codex：Responses 协议兼容改造",
-    href: "/notes/new-api-anthropic-responses-codex.html",
-    meta: "Anthropic / Responses",
+    href: "/notes/decision-model-inference-checks.html",
+    zh: { meta: "模型部署与验收", title: "模型加载了，第一次推理为什么还会失败？" },
+    en: { meta: "Inference testing", title: "Testing the first real request on Open-Jev and Intern-Decision" },
+  },
+  {
+    href: "/notes/oceanbase-vector-index-memory.html",
+    zh: { meta: "向量索引排障", title: "OceanBase 加了内存，向量索引为什么还报错？" },
+    en: { meta: "Vector indexing", title: "Why a larger OceanBase instance still ran out of vector index memory" },
   },
 ] as const;
 </script>
@@ -38,28 +43,28 @@ const notes = [
         <p class="notes-copy">
           {{
             locale === "zh"
-              ? "把项目复盘、架构取舍和 AI 工程实践集中整理出来，方便自己回看，也方便后来者少踩坑。"
-              : "Project reviews, architecture notes, and AI engineering practices collected for reuse and future reference."
+              ? "我把项目里最难判断的那一步记下来，写清当时看到了什么、试了哪些办法，最后靠什么确认结果。"
+              : "What I observed, what I tried, and how I checked the result. Articles are in Chinese."
           }}
         </p>
       </div>
 
       <div class="notes-panel">
-        <a class="notes-card notes-card-featured" href="/notes/index.html">
+        <a class="notes-card" href="/notes/index.html">
           <span class="notes-card-meta">{{ locale === "zh" ? "专栏入口" : "Index" }}</span>
           <span class="notes-card-title">{{ locale === "zh" ? "进入博客 / 笔记专栏" : "Open Notes" }}</span>
           <span class="notes-card-desc">
             {{
               locale === "zh"
-                ? "查看全部 AI、RAG、FastGPT、Docker、MediaPipe 与工程复盘笔记。"
-                : "Browse AI, RAG, FastGPT, Docker, MediaPipe, and engineering review notes."
+                ? "按标题搜索，或按技术方向浏览。"
+                : "Search by title or browse by topic."
             }}
           </span>
         </a>
 
         <a v-for="note in notes" :key="note.href" class="notes-card" :href="note.href">
-          <span class="notes-card-meta">{{ note.meta }}</span>
-          <span class="notes-card-title">{{ note.title }}</span>
+          <span class="notes-card-meta">{{ note[locale ?? "zh"].meta }}</span>
+          <span class="notes-card-title">{{ note[locale ?? "zh"].title }}</span>
         </a>
       </div>
     </div>
@@ -159,12 +164,6 @@ const notes = [
       transform: translateY(-4px);
       border-color: var(--color-orange-400);
       background: color-mix(in srgb, var(--color-orange-400) 16%, var(--color-beige-500));
-    }
-  }
-
-  &-featured {
-    @include mixins.mq("md") {
-      grid-row: span 2;
     }
   }
 

@@ -1,6 +1,5 @@
 import thumbnailCubeWar from "../../../assets/thumbnails/cubewar.webp";
 import thumbnailPokedex from "../../../assets/thumbnails/pokedex.webp";
-import thumbnailSharkie from "../../../assets/thumbnails/sharkie.webp";
 import thumbnailStreakon from "../../../assets/thumbnails/streakon.webp";
 import thumbnailFastGPT from "../../../assets/thumbnails/fastgpt-workflow.png";
 
@@ -50,10 +49,10 @@ export default [
     description: "End-to-end deployment from one image to textured and geometry models",
   },
   {
-    title: "Internal AI Assistant · Workflow Design",
+    title: "AI Assistant · Knowledge Retrieval and File Delivery",
     slug: "workflow-assistant",
-    thumbnail: thumbnailSharkie,
-    description: "Controllable LLM workflow orchestration",
+    thumbnail: "/notes/images/agent-file-delivery.svg",
+    description: "Match tool progress by call ID and pass chat files to the next step",
   },
   {
     title: "Software Copyrights",

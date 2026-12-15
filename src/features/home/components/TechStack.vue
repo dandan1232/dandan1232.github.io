@@ -15,7 +15,7 @@ const stackGroupsZh = [
   },
   {
     title: "后端 & 平台",
-    items: ["FastAPI", "Spring Boot", "RESTful API"],
+    items: ["FastAPI", "Spring Boot", "REST", "SSE"],
   },
   {
     title: "数据库",
@@ -23,7 +23,7 @@ const stackGroupsZh = [
   },
   {
     title: "AI & 工具",
-    items: ["RAG / LangChain", "FastGPT", "NLP (SpaCy, etc.)", "OpenAI / GLM API"],
+    items: ["RAG / LangChain", "FastGPT", "QwenPaw", "spaCy", "OpenAI / GLM API"],
   },
   {
     title: "DevOps & 其他",
@@ -42,7 +42,7 @@ const stackGroupsEn = [
   },
   {
     title: "Backend & Platforms",
-    items: ["FastAPI", "Spring Boot", "RESTful API"],
+    items: ["FastAPI", "Spring Boot", "REST", "SSE"],
   },
   {
     title: "Databases",
@@ -50,7 +50,7 @@ const stackGroupsEn = [
   },
   {
     title: "AI & Tools",
-    items: ["RAG / LangChain", "FastGPT", "NLP (SpaCy, etc.)", "OpenAI / GLM API"],
+    items: ["RAG / LangChain", "FastGPT", "QwenPaw", "spaCy", "OpenAI / GLM API"],
   },
   {
     title: "DevOps & Other",
@@ -69,8 +69,8 @@ const stackGroupsEn = [
         <p class="tech-stack-copy">
           {{
             locale === "zh"
-              ? "从前端交互到后端服务、数据库、RAG 和部署链路，按实际项目里常用的组合整理。"
-              : "A practical stack across frontend interaction, backend services, databases, RAG, and deployment workflows."
+              ? "我用 FastGPT 和 QwenPaw 连接工具与对话，在页面上实时展示调用进度和生成的附件。做知识库时，也会排查检索和向量索引问题。"
+              : "I connect FastGPT and QwenPaw to show live tool progress and files in chat. I also troubleshoot retrieval and vector indexing in knowledge bases."
           }}
         </p>
       </div>

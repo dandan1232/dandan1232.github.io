@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>模型评测实验室｜同一道题，三份作品怎么比？ | Echo Notes</title>
+  <meta name="description" content="用一张鹈鹕骑车图拆解评测方法。把能否打开、有没有画对、个人更喜欢哪张分开记录，保留原始作品和修补说明。">
+  <link rel="stylesheet" href="./theme.css">
+</head>
+<body>
+  <div id="particles-js"></div>
+  <main class="wrap">
+    <div class="topbar">
+      <div class="topbar-actions">
+        <a class="btn" href="./index.html">返回笔记专栏</a>
+        <a class="btn" href="../index.html">返回首页</a>
+      </div>
+      <div class="theme-switcher">
+        <button id="theme-toggle-btn" type="button" title="切换主题">🎨</button>
+      </div>
+    </div>
+    <article class="article long-form case-study">
+      <p class="meta">2026-12-15 · 模型评测 / 视觉生成</p>
+      <h1>模型评测实验室｜同一道题，三份作品怎么比？</h1>
+      <p>同样让三个模型画一只骑自行车的鹈鹕，我会先把图缩到同样大小，遮住模型名，再看一眼车蹬。鸟画得再漂亮，脚悬在半空，和「骑车」还是差了一点。</p>
+      <p>这道题来自我参与整理的<a href="https://github.com/dandan1232/model-eval-lab">模型评测实验室</a>。项目收录了 23 组任务，覆盖 SVG 矢量图、浏览器三维场景、Blender 建模和网页游戏。部分任务只有题目。以整理这篇笔记时的仓库为例，第 1 组可以拿三份作品对照，第 22 组还只有提示词。</p>
+      <h2>把题目抄在评审表最上面</h2>
+      <p>开始之前，我会先固定提示词、语言版本和参考图。遇到一组里有多条指令的题目，也记下它们是逐条发送，还是一次发完。给其中一个模型补一句「把鸟爪放到脚蹬上」，就应该另开一轮。</p>
+      <p>下面是我给鹈鹕这道题设计的一张空白评审表。它可以拿来复查作品，仓库里的模型没有据此打过分。</p>
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">检查项</th>
+            <th scope="col">看哪里</th>
+            <th scope="col">怎么记</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>文件能用吗</td>
+            <td>在同一浏览器打开原始 SVG</td>
+            <td>能打开、报错、待验证</td>
+          </tr>
+          <tr>
+            <td>主体画对了吗</td>
+            <td>长喙和喉囊能否辨认，车轮和车架是否完整</td>
+            <td>分项记录，保留具体缺失处</td>
+          </tr>
+          <tr>
+            <td>动作成立吗</td>
+            <td>身体、车座、脚蹬的位置关系</td>
+            <td>写下支持判断的细节</td>
+          </tr>
+          <tr>
+            <td>更喜欢哪张</td>
+            <td>隐去模型名，交换左右顺序再看</td>
+            <td>记录偏好和理由，允许平局</td>
+          </tr>
+        </tbody>
+      </table>
+      <h2>先保留第一次运行的结果</h2>
+      <p>如果一份网页作品打开是白屏，我先记下环境和现象，再检查依赖。假如改了一个资源路径就能显示，我会同时保留「原版未显示」和「修补后可查看」两条记录。前者回答能否直接交付，后者才让人有机会比较画面。</p>
+      <p>换成第 21 组的「明月松间照，清泉石上流」，检查项也得跟着变。月亮、松林、泉水、石头可以逐一核对。光线有没有穿过树梢，水流是否贴着石面，要看它们之间的关系。至于哪幅更有诗意，留给观看的人写一句理由。</p>
+      <h2>我会怎样读结果</h2>
+      <ul>
+        <li>先列出同一轮里实际收到的作品。缺交、没有运行和运行失败分开记，空白项不计作零分。</li>
+        <li>能运行验证的部分，给出复现条件。需要主观判断的部分，保留两张作品和评审理由。</li>
+        <li>一次对比只说明这一轮的表现。要据此选择工具，还得换一批接近自己日常工作的题目，再看结果是否稳定。</li>
+      </ul>
+      <p>最有用的一条记录往往很短。比如「车架和轮子都齐了，脚没有碰到脚蹬」。下次换模型、改提示词，都可以回来看同一个细节。</p>
+    </article>
+  </main>
+  <script src="./theme.js"></script>
+</body>
+</html>

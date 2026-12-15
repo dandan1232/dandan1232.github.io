@@ -12,6 +12,8 @@ const NOTES_GROUPS = [
     id: "ai",
     label: "AI 应用",
     items: [
+      { title: "模型评测实验室：同题作品对照", href: "./model-eval-lab.html" },
+      { title: "FastGPT 与 QwenPaw 工具调用和文件交付", href: "./fastgpt-qwenpaw-file-delivery.html" },
       { title: "Clawith 工作台与用户环境隔离", href: "./clawith-user-environment-isolation.html" },
       { title: "JobTailor：AI 简历诊断与岗位定制", href: "./jobtailor-evidence-based-resume.html" },
       { title: "LearnSphere AI 主动回忆学习平台", href: "./learnsphere-ai-active-recall.html" },
@@ -28,6 +30,7 @@ const NOTES_GROUPS = [
     id: "ai-infra",
     label: "AI 基础设施",
     items: [
+      { title: "Open-Jev 与 Intern-Decision 首次推理验收", href: "./decision-model-inference-checks.html" },
       { title: "new-api MiniMax 视频 V2 适配器", href: "./new-api-minimax-video-v2.html" },
       { title: "new-api 视频小数秒差额结算", href: "./new-api-video-duration-reconciliation.html" },
       { title: "Anthropic 渠道 Responses 与 Codex 兼容", href: "./new-api-anthropic-responses-codex.html" },
@@ -62,6 +65,7 @@ const NOTES_GROUPS = [
     id: "devops",
     label: "工程运维",
     items: [
+      { title: "OceanBase 向量索引内存排障", href: "./oceanbase-vector-index-memory.html" },
       { title: "Docker Desktop 数据迁移", href: "./docker-desktop-data-migration.html" }
     ]
   },
@@ -69,6 +73,7 @@ const NOTES_GROUPS = [
     id: "multimodal",
     label: "多模态",
     items: [
+      { title: "FlowGuard AI：装配视频证据复核", href: "./flowguard-video-evidence.html" },
       { title: "数字人重复播放问题复盘", href: "./digital-human-repeat-playback.html" },
       { title: "MediaPipe 摸索笔记", href: "./mediapipe-exploration-notes.html" }
     ]

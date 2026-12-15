@@ -107,17 +107,17 @@ const handleTimelineCreated = (timeline: gsap.core.Timeline, delay: number) => {
 };
 
 const SERVICES_EN = [
-  { name: "Keep exploring AI + knowledge graphs + RAG" },
-  { name: "Improve system design and distributed architecture skills" },
-  { name: "Find fresh ideas and new things" },
-  { name: "Keep learning and enriching myself" },
+  { name: "Agent workflows and file access" },
+  { name: "Model evaluation and video review" },
+  { name: "GPU deployment and inference testing" },
+  { name: "Vector index troubleshooting" },
 ] as const satisfies { name: string }[];
 
 const SERVICES_ZH = [
-  { name: "持续深入探索 AI + 知识图谱 + RAG" },
-  { name: "提升系统设计与分布式架构能力" },
-  { name: "发现新鲜事儿" },
-  { name: "充实自己" },
+  { name: "智能体工具调用与文件权限" },
+  { name: "模型评测与视频证据复核" },
+  { name: "GPU 模型部署与推理验收" },
+  { name: "知识库向量索引排障" },
 ] as const satisfies { name: string }[];
 
 const services = computed(() => {

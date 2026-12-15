@@ -10,6 +10,15 @@ interface CollectionProject {
 
 export const projectCollection = [
   {
+    title: { zh: "模型评测实验室", en: "Model Eval Lab" },
+    description: {
+      zh: "整理 23 组视觉生成任务，按模型归档已有作品，方便对照提示词逐项复查。",
+      en: "Compare available outputs across models against the original prompts for 23 visual tasks.",
+    },
+    source: "https://github.com/dandan1232/model-eval-lab",
+    thumbnail: "model-eval-lab",
+  },
+  {
     title: { zh: "麦迹 · mai-recap", en: "Mai Recap" },
     description: {
       zh: "把近期麦当劳点餐记录变成五页回顾与分享卡，支持网页查询和本地生成。",
@@ -58,8 +67,8 @@ export const projectCollection = [
   {
     title: { zh: "FlowGuard AI", en: "FlowGuard AI" },
     description: {
-      zh: "对照标准操作流程审查装配视频，串联逐步证据、人工复核与返工。",
-      en: "Audit assembly videos against SOPs, with step evidence, human review and rework.",
+      zh: "对照操作规程复核装配视频，区分疑似漏装和画面遮挡，保留返工前后的证据。",
+      en: "Review assembly footage against a procedure, flag blocked views separately and trace rework.",
     },
     source: "https://github.com/SparkAgentForge/flowguard-ai/tree/main",
     thumbnail: "flowguard",

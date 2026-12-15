@@ -390,6 +390,18 @@ blockquote {
   max-width: 800px;
 }
 
+.case-study h1 {
+  text-wrap: balance;
+}
+
+.case-study p + p {
+  margin-top: 0.7em;
+}
+
+.case-study table {
+  display: table;
+}
+
 .long-form h2 {
   margin-top: 30px;
   scroll-margin-top: 18px;
@@ -937,6 +949,17 @@ body.notes-detail.sidebar-open .notes-sidebar-overlay {
 @media (max-width: 640px) {
   body.notes-detail .topbar {
     padding-left: 72px;
+  }
+
+  .case-study {
+    padding: 16px;
+  }
+
+  .case-study th,
+  .case-study td {
+    min-width: 0;
+    padding: 8px 6px;
+    overflow-wrap: anywhere;
   }
 
   .card,

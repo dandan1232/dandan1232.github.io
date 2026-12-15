@@ -1,6 +1,5 @@
 import thumbnailCubeWar from "../../../assets/thumbnails/cubewar.webp";
 import thumbnailPokedex from "../../../assets/thumbnails/pokedex.webp";
-import thumbnailSharkie from "../../../assets/thumbnails/sharkie.webp";
 import thumbnailStreakon from "../../../assets/thumbnails/streakon.webp";
 import thumbnailFastGPT from "../../../assets/thumbnails/fastgpt-workflow.png";
 
@@ -50,10 +49,10 @@ export default [
     description: "从单张图片到纹理与几何模型的端到端部署",
   },
   {
-    title: "内部 AI 助手 · Workflow 设计",
+    title: "AI 助手 · 知识问答与文件交付",
     slug: "workflow-assistant",
-    thumbnail: thumbnailSharkie,
-    description: "可控、可扩展的 LLM 流程编排",
+    thumbnail: "/notes/images/agent-file-delivery.svg",
+    description: "按调用编号展示进度，把聊天附件交给下一步工作流",
   },
   {
     title: "软著资料",
