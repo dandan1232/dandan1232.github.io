@@ -1,4 +1,5 @@
 {
+  "site-title": "Echo Lin · Full-Stack Development · AI Applications",
   "about": "About",
   "about-intro": "I build full-stack AI applications, retrieval systems and agents.<br />My recent work covers model evaluation and video review. I also write about tool calls, inference testing and vector indexing.",
   "about-tagline": "Builds creative full-stack applications and explores the edge between AI systems and digital life.",
@@ -25,6 +26,9 @@
   "next-project": "Next Project",
   "page-navigation": "Page navigation",
   "projects": "Projects",
+  "timeline": "Milestones",
+  "timeline-earlier": "Show {count} earlier milestones",
+  "timeline-collapse": "Hide earlier milestones",
   "project-collection-title": "Personal Project Collection",
   "project-collection-count": "{count} projects",
   "project-collection-description": "Explore model evaluation, video review, interactive learning and everyday tools.",

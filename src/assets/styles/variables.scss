@@ -1,6 +1,8 @@
 :root {
   /* Heights */
   --height-header: 72px;
+  --mobile-nav-height: 54px;
+  --mobile-nav-bottom: calc(12px + env(safe-area-inset-bottom, 0px));
 
   /* Layout */
   --breakpoint-sm: 480px;

@@ -35,7 +35,7 @@ watchEffect((onInvalidate) => {
 
 <template>
   <Transition name="scroll-icon">
-    <div v-if="!hasScrolled" class="scroll-icon">
+    <div v-if="!hasScrolled" class="scroll-icon" aria-hidden="true">
       <SwipeUp v-if="isTouchDevice" class="scroll-icon-swipe-up" />
       <div v-else class="scroll-icon-pointer">
         <div class="scroll-icon-mouse">
@@ -66,10 +66,14 @@ watchEffect((onInvalidate) => {
   width: 100%;
   display: flex;
   align-items: flex-end;
-  padding-bottom: var(--space-outer);
+  padding-bottom: calc(var(--mobile-nav-bottom) + var(--mobile-nav-height) + var(--space-outer));
   justify-content: center;
   z-index: var(--z-index-header);
   pointer-events: none;
+
+  @include mixins.mq("lg") {
+    padding-bottom: var(--space-outer);
+  }
 
   * {
     pointer-events: none;
@@ -140,6 +144,13 @@ watchEffect((onInvalidate) => {
         }
       }
     }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .scroll-icon-swipe-up,
+  .scroll-icon-mouse-dot {
+    animation: none;
   }
 }
 </style>

@@ -4,6 +4,8 @@ import { previews } from "../../../content/projects/previews";
 import { locale } from "../../../i18n/store";
 import PreviewCard from "../../projects/components/PreviewCard.vue";
 import ProjectCollection from "./ProjectCollection.vue";
+import ProjectTimeline from "./ProjectTimeline.vue";
+import ArrowRightLong from "../../../components/icons/ArrowRightLong.vue";
 import NotchSection from "../../../components/NotchSection.vue";
 import Banner from "../../../components/Banner.vue";
 import { t } from "../../../i18n/utils/translate";
@@ -38,6 +40,10 @@ onMounted(loadPreviews);
       <div class="projects-title">
         <Banner class="projects-title-banner" :copy="t('selected')" size="sm" animated />
         <h2 class="projects-title-copy">{{ t("projects") }}</h2>
+        <a class="projects-timeline-link" href="#timeline">
+          {{ t("timeline") }}
+          <ArrowRightLong aria-hidden="true" />
+        </a>
       </div>
     </div>
     <div class="grid">
@@ -45,6 +51,7 @@ onMounted(loadPreviews);
       <div class="projects-cards">
         <PreviewCard v-for="preview in loadedPreviews" :key="preview.title" :preview="preview" />
       </div>
+      <ProjectTimeline />
     </div>
   </div>
 </template>
@@ -77,15 +84,16 @@ onMounted(loadPreviews);
 
   &-title {
     position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-sm);
+    flex-wrap: wrap;
     padding-top: var(--space-md);
     grid-column: 1 / 13;
 
-    @include mixins.mq("md") {
-      grid-column: 1 / 10;
-    }
-
     @include mixins.mq("lg") {
-      grid-column: 3 / 8;
+      grid-column: 3 / span 8;
     }
 
     &-copy {
@@ -112,6 +120,25 @@ onMounted(loadPreviews);
         left: -16px;
         transform: translate(0, -20%) rotate(-6deg);
       }
+    }
+  }
+
+  &-timeline-link {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    gap: var(--space-xs);
+    font-weight: 700;
+
+    svg {
+      width: var(--icon-size-xs);
+      transform: rotate(90deg);
+      --stroke-width: 2px;
+    }
+
+    &:is(:hover, :focus-visible) {
+      text-decoration: underline;
+      text-underline-offset: 4px;
     }
   }
 

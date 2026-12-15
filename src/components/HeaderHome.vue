@@ -108,7 +108,7 @@ onMounted(() => {
 <style scoped lang="scss">
 .header-home {
   position: fixed;
-  bottom: calc(12px + env(safe-area-inset-bottom));
+  bottom: var(--mobile-nav-bottom);
   left: 50%;
   transform: translateX(-50%);
   z-index: var(--z-index-header-home);
@@ -145,6 +145,7 @@ onMounted(() => {
   &-mobile-links {
     display: flex;
     width: 100%;
+    min-height: var(--mobile-nav-height);
     padding: 4px;
     background-color: var(--color-beige-500);
     border: 1px solid var(--color-text-300);
@@ -165,7 +166,6 @@ onMounted(() => {
     position: relative;
     flex: 1;
     width: auto;
-    min-height: 44px;
 
     &[aria-current="location"] {
       background: var(--color-orange-400);

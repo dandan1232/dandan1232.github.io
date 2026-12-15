@@ -56,8 +56,8 @@ const notes = [
           <span class="notes-card-desc">
             {{
               locale === "zh"
-                ? "按标题搜索，或按技术方向浏览。"
-                : "Search by title or browse by topic."
+                ? "搜索标题、标签、摘要或分类。"
+                : "Search titles, tags, summaries or categories."
             }}
           </span>
         </a>

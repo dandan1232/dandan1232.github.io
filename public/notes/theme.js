@@ -399,11 +399,16 @@ function initNotesIndex() {
   const summary = document.getElementById("notes-search-summary");
   const empty = document.getElementById("notes-no-results");
   const normalize = (text) => text.normalize("NFKC").trim().toLowerCase();
-  const notes = Array.from(list.querySelectorAll(".card")).map((element) => ({
-    element,
-    title: normalize(element.querySelector(".note-title")?.textContent || ""),
-    date: element.querySelector(".meta")?.textContent.match(/\d{4}-\d{2}-\d{2}/)?.[0] || "",
-  }));
+  const notes = Array.from(list.querySelectorAll(".card"), (element) => {
+    const meta = element.querySelector(".meta")?.textContent || "";
+    const category = meta.replace(/^[^·]*·/, "");
+    const fields = Array.from(element.querySelectorAll(".note-title, .desc, .tag"), (field) => field.textContent);
+    return {
+      element,
+      searchFields: [...fields, category].map(normalize),
+      date: meta.match(/\d{4}-\d{2}-\d{2}/)?.[0] || "",
+    };
+  });
   notes.sort((a, b) => b.date.localeCompare(a.date));
   list.append(...notes.map((note) => note.element));
 
@@ -411,7 +416,7 @@ function initNotesIndex() {
     const query = normalize(input.value);
     let count = 0;
     notes.forEach((note) => {
-      const matches = note.title.includes(query);
+      const matches = note.searchFields.some((field) => field.includes(query));
       note.element.hidden = !matches;
       if (matches) count++;
     });

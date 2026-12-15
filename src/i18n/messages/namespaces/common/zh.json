@@ -1,4 +1,5 @@
 {
+  "site-title": "Echo Lin · 全栈开发 · AI 应用",
   "about": "关于我",
   "about-intro": "我做全栈开发，关注 AI 应用、知识检索和智能体。<br/>最近在做模型评测和视频复核，也记录了工具调用、模型部署与向量索引排障的过程。",
   "about-tagline": "构建创意驱动的全栈应用，用代码探索 AI 与数字生活的边界。",
@@ -25,6 +26,9 @@
   "next-project": "下一个项目",
   "page-navigation": "页面导航",
   "projects": "项目",
+  "timeline": "成长时间线",
+  "timeline-earlier": "查看更早的 {count} 条经历",
+  "timeline-collapse": "收起早期经历",
   "project-collection-title": "个人项目合集",
   "project-collection-count": "{count} 个项目",
   "project-collection-description": "模型评测、视频复核、交互教学与生活工具。点击项目查看详情。",
