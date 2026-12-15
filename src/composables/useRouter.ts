@@ -1,15 +1,18 @@
+import { isProjectRoute } from "./useRouteObserver";
+
 export const useRouter = () => {
   const push = (path: string) => {
     if (typeof window !== "undefined") {
-      // The intercepted pushState in useRoute.ts will automatically trigger path updates
-      window.history.pushState(null, "", path);
+      const fromHome = window.location.pathname === "/" && isProjectRoute(path);
+      window.history.pushState(fromHome ? { homeScrollY: window.scrollY } : null, "", path);
     }
   };
 
   const replace = (path: string) => {
     if (typeof window !== "undefined") {
-      // The intercepted replaceState in useRoute.ts will automatically trigger path updates
-      window.history.replaceState(null, "", path);
+      // "Next project" reuses the same history entry and its original return position.
+      const state = isProjectRoute(path) ? window.history.state : null;
+      window.history.replaceState(state, "", path);
     }
   };
 
