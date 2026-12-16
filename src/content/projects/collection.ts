@@ -10,25 +10,6 @@ interface CollectionProject {
 
 export const projectCollection = [
   {
-    title: { zh: "模型评测实验室", en: "Model Eval Lab" },
-    description: {
-      zh: "整理 23 组视觉生成任务，按模型归档已有作品，方便对照提示词逐项复查。",
-      en: "Compare available outputs across models against the original prompts for 23 visual tasks.",
-    },
-    source: "https://github.com/dandan1232/model-eval-lab",
-    thumbnail: "model-eval-lab",
-  },
-  {
-    title: { zh: "麦迹 · mai-recap", en: "Mai Recap" },
-    description: {
-      zh: "把近期麦当劳点餐记录变成五页回顾与分享卡，支持网页查询和本地生成。",
-      en: "Turn recent McDonald's orders into a five-page recap and share card, online or locally.",
-    },
-    source: "https://github.com/dandan1232/mai-recap",
-    thumbnail: "mai-recap",
-    badge: { zh: "开发者大赛", en: "Developer Contest" },
-  },
-  {
     title: { zh: "层境 · LayerScape", en: "LayerScape" },
     description: {
       zh: "用中文课程、二维计算与三维模型，逐步看懂 Transformer。",
@@ -56,6 +37,24 @@ export const projectCollection = [
     thumbnail: "cyber-town",
   },
   {
+    title: { zh: "那就这样吧", en: "Just Like This" },
+    description: {
+      zh: "把晚饭选择、购物决策和解压小工具放在一起，让生活轻松一点。",
+      en: "Everyday decision and relaxation tools, from dinner choices to shopping dilemmas.",
+    },
+    source: "https://github.com/dandan1232/Just-Like-This",
+    thumbnail: "just-like-this",
+  },
+  {
+    title: { zh: "雷神自动暂停", en: "Raiden Auto Pause" },
+    description: {
+      zh: "检测游戏或 Steam 退出后尝试暂停雷神加速器，减少忘记暂停的时长消耗。",
+      en: "Try to pause the Raiden accelerator when a game or Steam exits to save unused time.",
+    },
+    source: "https://github.com/dandan1232/raiden_pause",
+    thumbnail: "raiden",
+  },
+  {
     title: { zh: "小鲜知 · 智能到期提醒", en: "Fresh Reminder" },
     description: {
       zh: "集中管理食品保质期、证件、账单与纪念日的微信小程序。",
@@ -63,16 +62,6 @@ export const projectCollection = [
     },
     source: "https://github.com/dandan1232/reminder-anything-uniapp",
     thumbnail: "reminder",
-  },
-  {
-    title: { zh: "FlowGuard AI", en: "FlowGuard AI" },
-    description: {
-      zh: "对照操作规程复核装配视频，区分疑似漏装和画面遮挡，保留返工前后的证据。",
-      en: "Review assembly footage against a procedure, flag blocked views separately and trace rework.",
-    },
-    source: "https://github.com/SparkAgentForge/flowguard-ai/tree/main",
-    thumbnail: "flowguard",
-    badge: { zh: "黑客松", en: "Hackathon" },
   },
   {
     title: { zh: "LearnSphere", en: "LearnSphere" },
@@ -102,6 +91,35 @@ export const projectCollection = [
     thumbnail: "evidence-bureau",
   },
   {
+    title: { zh: "模型评测实验室", en: "Model Eval Lab" },
+    description: {
+      zh: "整理 23 组视觉生成任务，按模型归档已有作品，方便对照提示词逐项复查。",
+      en: "Compare available outputs across models against the original prompts for 23 visual tasks.",
+    },
+    source: "https://github.com/dandan1232/model-eval-lab",
+    thumbnail: "model-eval-lab",
+  },
+  {
+    title: { zh: "麦迹 · mai-recap", en: "Mai Recap" },
+    description: {
+      zh: "把近期麦当劳点餐记录变成五页回顾与分享卡，支持网页查询和本地生成。",
+      en: "Turn recent McDonald's orders into a five-page recap and share card, online or locally.",
+    },
+    source: "https://github.com/dandan1232/mai-recap",
+    thumbnail: "mai-recap",
+    badge: { zh: "开发者大赛", en: "Developer Contest" },
+  },
+  {
+    title: { zh: "FlowGuard AI", en: "FlowGuard AI" },
+    description: {
+      zh: "对照操作规程复核装配视频，区分疑似漏装和画面遮挡，保留返工前后的证据。",
+      en: "Review assembly footage against a procedure, flag blocked views separately and trace rework.",
+    },
+    source: "https://github.com/SparkAgentForge/flowguard-ai/tree/main",
+    thumbnail: "flowguard",
+    badge: { zh: "黑客松", en: "Hackathon" },
+  },
+  {
     title: { zh: "JobTailor", en: "JobTailor" },
     description: {
       zh: "对照目标岗位分析简历，逐条审阅有依据的修改建议，再生成和导出。",
@@ -120,15 +138,6 @@ export const projectCollection = [
     thumbnail: "convertkit",
   },
   {
-    title: { zh: "那就这样吧", en: "Just Like This" },
-    description: {
-      zh: "把晚饭选择、购物决策和解压小工具放在一起，让生活轻松一点。",
-      en: "Everyday decision and relaxation tools, from dinner choices to shopping dilemmas.",
-    },
-    source: "https://github.com/dandan1232/Just-Like-This",
-    thumbnail: "just-like-this",
-  },
-  {
     title: { zh: "HeartCloud Live", en: "HeartCloud Live" },
     description: {
       zh: "学生提交英文单词，大屏实时汇成彩色爱心词云，让课堂互动被看见。",
@@ -136,15 +145,6 @@ export const projectCollection = [
     },
     source: "https://github.com/dandan1232/heartcloud-live",
     thumbnail: "heartcloud",
-  },
-  {
-    title: { zh: "雷神自动暂停", en: "Raiden Auto Pause" },
-    description: {
-      zh: "检测游戏或 Steam 退出后尝试暂停雷神加速器，减少忘记暂停的时长消耗。",
-      en: "Try to pause the Raiden accelerator when a game or Steam exits to save unused time.",
-    },
-    source: "https://github.com/dandan1232/raiden_pause",
-    thumbnail: "raiden",
   },
   {
     title: { zh: "洞庭山泉 · 山泉弹珠台", en: "Mountain Spring Pinball" },
