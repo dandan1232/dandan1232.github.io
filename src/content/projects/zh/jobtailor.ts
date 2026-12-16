@@ -22,9 +22,9 @@ export default {
       props: {
         type: "image",
         presentation: "screenshot",
-        src: "/notes/images/jobtailor/input-workspace.webp",
-        alt: "JobTailor 简历与岗位描述输入工作区",
-        caption: "解析简历并输入目标岗位描述；文件名已做模糊处理。",
+        src: "/images/jobtailor/job-match.webp",
+        alt: "JobTailor 左侧显示示例简历和后端岗位要求，右侧逐项列出匹配依据。",
+        caption: "示例简历里能找到 Python、FastAPI 和 Redis 的使用经历，Kubernetes 部署经验还需要本人确认。",
       },
     },
     {
@@ -44,9 +44,9 @@ export default {
       props: {
         type: "image",
         presentation: "screenshot",
-        src: "/notes/images/jobtailor/revision-review.webp",
-        alt: "JobTailor 原文与修改建议对照审阅界面",
-        caption: "建议审阅示例，AI 候选内容仍需人工核对。",
+        src: "/images/jobtailor/project-studio.webp",
+        alt: "JobTailor 的 3D 项目讲解室，左侧展示 Redis 缓存示意图，右侧可勾选简历原句。",
+        caption: "从示例简历中选出一句话，用 3D 模型讲解如何缓存热门商品。图中的 42% 来自示例简历。",
       },
     },
     {

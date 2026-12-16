@@ -9,7 +9,7 @@ export default [
   {
     title: "JobTailor · Evidence-Based Resume Review",
     slug: "jobtailor",
-    thumbnail: "/notes/images/jobtailor/input-workspace.webp",
+    thumbnail: "/images/jobtailor/overview.webp",
     description: "Review role fit against real experience and apply suggestions individually",
   },
   {

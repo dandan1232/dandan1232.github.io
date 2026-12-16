@@ -22,9 +22,9 @@ export default {
       props: {
         type: "image",
         presentation: "screenshot",
-        src: "/notes/images/jobtailor/input-workspace.webp",
-        alt: "JobTailor resume and job description input workspace",
-        caption: "Parse a resume and enter the target job description; the filename is blurred.",
+        src: "/images/jobtailor/job-match.webp",
+        alt: "JobTailor shows a sample resume and backend job description beside a requirement-by-requirement match report.",
+        caption: "The sample resume shows experience with Python, FastAPI and Redis. The applicant still needs to confirm whether they have deployed services with Kubernetes.",
       },
     },
     {
@@ -44,9 +44,9 @@ export default {
       props: {
         type: "image",
         presentation: "screenshot",
-        src: "/notes/images/jobtailor/revision-review.webp",
-        alt: "JobTailor review view comparing original text and suggested edits",
-        caption: "Suggestion review example; AI drafts still require human fact-checking.",
+        src: "/images/jobtailor/project-studio.webp",
+        alt: "JobTailor’s project studio shows a 3D Redis illustration alongside selectable lines from the resume.",
+        caption: "A line from the sample resume becomes a 3D walkthrough of how Redis caches popular products. The 42% reduction in response time comes from the sample.",
       },
     },
     {

@@ -9,7 +9,7 @@ export default [
   {
     title: "JobTailor · AI 简历诊断与岗位定制",
     slug: "jobtailor",
-    thumbnail: "/notes/images/jobtailor/input-workspace.webp",
+    thumbnail: "/images/jobtailor/overview.webp",
     description: "对照真实经历诊断岗位匹配，逐条审阅并采纳修改",
   },
   {
