@@ -41,15 +41,8 @@ watch(language, refreshLayout);
     </div>
 
     <ul id="project-collection-list" class="project-collection-list">
-      <li v-for="project in visibleProjects" :key="project.source">
-        <Link
-          class="project-collection-link children-unclickable"
-          :href="project.source"
-          external
-          :aria-label="t('project-collection-link', { project: project.title[language] })"
-          data-cursor="arrow-external"
-          data-hoversound="hover"
-        >
+      <li v-for="project in visibleProjects" :key="project.thumbnail">
+        <div class="project-collection-card">
           <img
             class="project-collection-image"
             :src="`/images/project-collection/${project.thumbnail}.jpg`"
@@ -65,9 +58,36 @@ watch(language, refreshLayout);
               {{ project.title[language] }}
             </span>
             <span class="project-collection-project-description">{{ project.description[language] }}</span>
+            <span class="project-collection-links">
+              <Link
+                v-if="project.demo"
+                :href="project.demo"
+                external
+                :aria-label="t('project-collection-demo-link', { project: project.title[language] })"
+                data-cursor="arrow-external"
+              >
+                {{ t("project-collection-demo") }}
+              </Link>
+              <Link
+                :href="project.preview || `/images/project-collection/${project.thumbnail}.jpg`"
+                external
+                :aria-label="t('project-collection-preview-link', { project: project.title[language] })"
+                data-cursor="arrow-external"
+              >
+                {{ t("project-collection-preview") }}
+              </Link>
+              <Link
+                v-if="project.source"
+                :href="project.source"
+                external
+                :aria-label="t('project-collection-link', { project: project.title[language] })"
+                data-cursor="arrow-external"
+              >
+                {{ t("source-code") }}
+              </Link>
+            </span>
           </span>
-          <ArrowRight class="project-collection-link-icon" aria-hidden="true" />
-        </Link>
+        </div>
       </li>
     </ul>
     <button
@@ -196,22 +216,31 @@ watch(language, refreshLayout);
     }
   }
 
-  &-link {
+  &-card {
     display: flex;
     align-items: flex-start;
     gap: var(--space-sm);
     min-height: 108px;
-    padding: var(--space-md) 0;
+    padding: var(--space-md) 0 var(--space-xs);
+  }
 
-    &:focus-visible {
-      outline: 2px solid var(--color-text-400);
-      outline-offset: 4px;
-    }
+  &-links {
+    display: flex;
+    flex-wrap: wrap;
+    column-gap: var(--space-md);
+    font-size: var(--font-size-sm);
+    font-weight: 700;
 
-    @include mixins.hover {
-      &:hover .project-collection-name {
-        text-decoration: underline;
-        text-underline-offset: 4px;
+    a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      text-decoration: underline;
+      text-underline-offset: 4px;
+
+      &:focus-visible {
+        outline: 2px solid var(--color-text-400);
+        outline-offset: 2px;
       }
     }
   }
@@ -251,13 +280,6 @@ watch(language, refreshLayout);
     font-size: var(--font-size-xxs);
     vertical-align: middle;
     white-space: nowrap;
-  }
-
-  &-link-icon {
-    flex: 0 0 16px;
-    width: 16px;
-    height: 16px;
-    margin-top: 5px;
   }
 
   @media (prefers-reduced-motion: reduce) {

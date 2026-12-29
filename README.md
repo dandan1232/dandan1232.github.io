@@ -32,9 +32,11 @@ Echo Lin 的个人作品集与技术笔记站点。在[作品集首页](https://
 
 | 想改什么 | 从哪里开始 |
 | --- | --- |
-| 首页项目合集 | 在 [collection.ts](src/content/projects/collection.ts) 填写中英文标题、简介和源码链接。`thumbnail` 对应[缩略图目录](public/images/project-collection/)里的同名 `.jpg`，填写时省略扩展名。 |
+| 首页项目合集 | 在 [collection.ts](src/content/projects/collection.ts) 填写中英文标题、简介。`thumbnail` 对应[缩略图目录](public/images/project-collection/)里的同名 `.jpg`，填写时省略扩展名。 |
 | 详细案例 | 对照 JobTailor 的[中文](src/content/projects/zh/jobtailor.ts)和[英文](src/content/projects/en/jobtailor.ts)版本，保持两份文件同名。展示顺序见 [projectIds](src/content/projects/index.ts)，列表文案与预览见 [previews](src/content/projects/previews/)。 |
 | 标签 | 在 [tagVariants.ts](src/components/tagVariants.ts) 查看标签定义。 |
 | 技术笔记 | 在 [public/notes/](public/notes/) 添加 HTML 文件，并在[笔记首页](public/notes/index.html)添加入口。 |
+
+首页合集每个项目可以单独填写三个网址。已验证可访问的在线地址填入 `demo`，公开仓库地址填入 `source`，截图地址填入 `preview`。未填体验地址或源码地址时会隐藏对应入口，未填截图地址时可打开站内项目配图。可参考「就这样吧」的配置。
 
 改完后切换中英文，核对标题、配图和跳转地址。运行 `npm run build` 后用 `npm run preview` 检查构建结果。部署时，[GitHub Actions](.github/workflows/deploy.yml) 还会处理笔记页面、生成站点地图并添加单页应用的回退页面。

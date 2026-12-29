@@ -3,12 +3,14 @@ import type { Locale } from "../../i18n/types";
 interface CollectionProject {
   title: Record<Locale, string>;
   description: Record<Locale, string>;
-  source: string;
+  source?: string;
+  demo?: string;
+  preview?: string;
   thumbnail: string;
   badge?: Record<Locale, string>;
 }
 
-export const projectCollection = [
+export const projectCollection: CollectionProject[] = [
   {
     title: { zh: "层境 · LayerScape", en: "LayerScape" },
     description: {
@@ -34,15 +36,19 @@ export const projectCollection = [
       en: "Meet three residents in a pixel-art office. They remember your conversations, and your relationship changes as you talk.",
     },
     source: "https://github.com/dandan1232/cyber-town",
+    demo: "https://cyber-town.vercel.app/",
+    preview: "https://github.com/dandan1232/cyber-town/blob/main/docs/screenshots/office.webp",
     thumbnail: "cyber-town",
   },
   {
-    title: { zh: "那就这样吧", en: "Just Like This" },
+    title: { zh: "就这样吧", en: "Just Like This" },
     description: {
       zh: "把晚饭选择、购物决策和解压小工具放在一起，让生活轻松一点。",
       en: "Everyday decision and relaxation tools, from dinner choices to shopping dilemmas.",
     },
     source: "https://github.com/dandan1232/Just-Like-This",
+    demo: "https://just-like-this.vercel.app/",
+    preview: "https://github.com/dandan1232/Just-Like-This/blob/main/image-5.png",
     thumbnail: "just-like-this",
   },
   {
@@ -88,6 +94,8 @@ export const projectCollection = [
       en: "Examine 3D evidence and connect clues to investigate The Vanished Tenant.",
     },
     source: "https://github.com/dandan1232/evidence-bureau",
+    demo: "https://evidence-bureau.vercel.app/",
+    preview: "https://github.com/dandan1232/evidence-bureau/blob/main/assets/screenshots/room-407.jpg",
     thumbnail: "evidence-bureau",
   },
   {
@@ -182,8 +190,7 @@ export const projectCollection = [
       zh: "围绕生活误会创作短剧，整理剧本、分镜与镜头提示词。仓库保持私有。",
       en: "A short comedy project with a script, storyboards and shot prompts. The repository remains private.",
     },
-    source: "https://github.com/dandan1232/WaytoAGI-Short-formdrama",
     thumbnail: "waytoagi-short-drama",
     badge: { zh: "WaytoAGI黑客松", en: "WaytoAGI Hackathon" },
   },
-] satisfies CollectionProject[];
+];
