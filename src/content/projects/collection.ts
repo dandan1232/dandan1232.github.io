@@ -18,6 +18,7 @@ export const projectCollection: CollectionProject[] = [
       en: "Explore Transformers through Chinese lessons, 2D calculations and 3D models.",
     },
     source: "https://github.com/dandan1232/transformer-layerscape",
+    demo: "https://150.158.48.172/tl/",
     thumbnail: "layerscape",
   },
   {
@@ -76,6 +77,7 @@ export const projectCollection: CollectionProject[] = [
       en: "Turn documents into chapter quizzes with scoring, source evidence and AI explanations.",
     },
     source: "https://github.com/dandan1232/LearnSphere",
+    demo: "https://150.158.48.172/learnsphere",
     thumbnail: "learnsphere",
   },
   {
@@ -85,6 +87,7 @@ export const projectCollection: CollectionProject[] = [
       en: "An online document studio for real-time collaborative writing and content creation.",
     },
     source: "https://github.com/dandan1232/CollabDocs",
+    demo: "https://150.158.48.172/",
     thumbnail: "collabdocs",
   },
   {
@@ -134,6 +137,7 @@ export const projectCollection: CollectionProject[] = [
       en: "Review evidence-based resume suggestions for a target role, then generate and export.",
     },
     source: "https://github.com/dandan1232/JobTailor",
+    demo: "https://150.158.48.172/job",
     thumbnail: "jobtailor",
   },
   {
